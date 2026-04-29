@@ -29,4 +29,4 @@ app.post('/generate', async (req, res) => {
 
 app.get('/health', (req, res) => res.json({ status: 'ok' }))
 
-app.listen(process.env.PORT || 3001, () => console.log('Worker running'))
+app.listen(process.env.PORT || 8080, () => console.log('Worker running'))
